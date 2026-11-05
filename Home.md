@@ -1,1 +1,56 @@
-Welcome to the blacksmith-organization-system wiki!
+# Blacksmith Organization System
+
+
+```
+************************************
+  Project in R tier scope "ANUBIS"
+     ______    _____    _____
+     | ___ \  |  _  |  /  ___|
+     | |_/ /  | | | |  \ `--.
+     | ___ \  | | | |   `--. \
+     | |_/ /  \ \_/ /  /\__/ /
+     \____(_)  \___(_) \____(_)
+
+    By Sett Sarverott @ 2019-2024
+************************************
+```
+
+
+---
+
+The **Blacksmith Organization System** (BOS) keeps a programmer's work in one
+shape on every machine: a **workshop** (`__WORKSHOP`) with its areas, scopes
+and projects, built, watched and inspected by code, and a **craft loop** that
+moves every change from a contributor's branch to a release and versions it.
+This is the documentation of its core, the npm package
+`blacksmith-organization-system`.
+
+## Start
+
+- [What BOS is and how to use it](https://github.com/Sarverott/blacksmith-organization-system#readme):
+  install, the `bos` commands, the library.
+- [Contributing](https://github.com/Sarverott/blacksmith-organization-system/blob/development/.github/CONTRIBUTING.md):
+  the contributors committee, branches, commits, checks.
+
+## Parts
+
+| Part | What is in it |
+| ---- | ------------- |
+| [Glossary](glossary) | every element of a workshop, one page each: what it is, why, where. Meaning comes before code |
+| [Architecture](architecture) | how the core's code holds it: [models](architecture-models), [interfaces](architecture-interfaces), [bridges](architecture-bridges) |
+| [Devlog](devlog) | where the core is going and the talk with the owner: vision, roadmap, TODO, questions, orders |
+| [Changelog](changelog-phase-0) | what happened, phase by phase, the owner's words kept as written |
+| [For agents](agents-NOTES) | what the AI agents working here found and concluded (they write, people read) |
+
+## Key ideas
+
+- [Workshop](glossary-workshop): `.BOS`, `devarmory`, `forge`, `craftbook`, `archive`.
+- [Scope](glossary-scope) and [project](glossary-project): `forge/<scope>/<project>`.
+- [Craft loop](glossary-craft-loop): `dev/<name>` → `development` → `revision` → `testing` → `releasing` → `master`.
+- Versions: semver `vX.Y.Z` for projects, [GRIH](glossary-grih) `vG.R.I.H` for scopes.
+
+---
+
+*This wiki is generated from [`docs/`](https://github.com/Sarverott/blacksmith-organization-system/tree/master/docs) of version
+1.0.0; edit the pages there. The same documentation, searchable:
+[https://blacksmith-organization-system.readthedocs.io/](https://blacksmith-organization-system.readthedocs.io/).*

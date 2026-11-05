@@ -1,1 +1,62 @@
-sidebar
+**[Home](Home)** · `1.0.0`
+
+- **Architecture**
+  - [Architecture of the core](architecture)
+  - [Models](architecture-models)
+  - [Interfaces](architecture-interfaces)
+  - [Bridges](architecture-bridges)
+  - [Workflows](architecture-workflows)
+- **Devlog**
+  - [devlog](devlog)
+  - [VISION](devlog-VISION)
+  - [ROADMAP](devlog-ROADMAP)
+  - [TODO](devlog-TODO)
+  - [BRAINSTORM](devlog-BRAINSTORM)
+  - [PROPOSALS](devlog-PROPOSALS)
+  - [ORDERS](devlog-ORDERS)
+  - [INQUIRIES](devlog-INQUIRIES)
+- **Changelog**
+  - [Phase 0](changelog-phase-0)
+  - [Phase 1](changelog-phase-1)
+  - [Phase 2](changelog-phase-2)
+- **For agents**
+  - [NOTES](agents-NOTES)
+  - [CLEO](agents-CLEO)
+- **Glossary**
+  - [BOS glossary](glossary)
+  - **Network**
+    - [Setternet](glossary-setternet)
+    - [Host role](glossary-host-role)
+    - [Canon](glossary-canon)
+  - **Workshop**
+    - [Workshop](glossary-workshop)
+    - [System (`.BOS`)](glossary-system)
+    - [Devarmory](glossary-devarmory)
+    - [Forge](glossary-forge)
+    - [Craftbook](glossary-craftbook)
+    - [Archive](glossary-archive)
+    - [Setup (`.BOS/setup`)](glossary-setup)
+    - [Data (`.BOS/data`)](glossary-data)
+    - [Nestrelm (`.BOS/nests`)](glossary-nestrelm)
+    - [Storylines (`.BOS/storylines`)](glossary-storylines)
+    - [Views](glossary-views)
+  - **Loop**
+    - [Craft loop](glossary-craft-loop)
+    - [GRIH](glossary-grih)
+  - **Elements**
+    - [Artefact](glossary-artefact)
+    - [Element anatomy](glossary-element-anatomy)
+    - [Scope](glossary-scope)
+    - [Project](glossary-project)
+    - [Sheme](glossary-sheme)
+    - [Throwbox](glossary-throwbox)
+    - [Sarcophag](glossary-sarcophag)
+    - [Exhibit](glossary-exhibit)
+    - [Scrapnote](glossary-scrapnote)
+    - [Craftset](glossary-craftset)
+    - [Collection](glossary-collection)
+    - [Postroad](glossary-postroad)
+
+---
+
+[Repository](https://github.com/Sarverott/blacksmith-organization-system) · [Read the Docs](https://blacksmith-organization-system.readthedocs.io/)
