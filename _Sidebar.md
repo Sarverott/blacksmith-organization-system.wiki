@@ -1,4 +1,4 @@
-**[Home](Home)** · `1.3.1`
+**[Home](Home)** · `1.4.10`
 
 - **Architecture**
   - [Architecture of the core](architecture)
@@ -44,6 +44,7 @@
     - [Craft loop](glossary-craft-loop)
     - [GRIH](glossary-grih)
     - [Authors](glossary-authors)
+    - [Mirror](glossary-mirror)
   - **Elements**
     - [Artefact](glossary-artefact)
     - [Element anatomy](glossary-element-anatomy)

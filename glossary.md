@@ -61,6 +61,7 @@ Internal parts of `.BOS/`:
 | [craft loop](glossary-craft-loop) | The branches every change travels and the events that version it |
 | [GRIH](glossary-grih) | The version scale of a scope: Generation, Reconstruction, Integration, Hooking |
 | [authors](glossary-authors) | Every entity that makes a project (people, agents, bots), one line each in `.github/AUTHORS` |
+| [mirror](glossary-mirror) | A copy of a project's repository on another host, kept identical to the source by the loop |
 
 ## Tree
 
