@@ -1,0 +1,7 @@
+{
+  "openExternalURLs": true,
+  "enableAdblocking": true,
+  "homepage": "https://github.com/Sarverott/blacksmith-organization-system/wiki",
+  "customSearchEngine": "https://github.com/search?q=repo%253ASarverott%252Fblacksmith-organization-system+%s",
+  "searchEngine": "custom"
+}
