@@ -1,4 +1,4 @@
-**[Home](Home)** · `1.2.0`
+**[Home](Home)** · `1.3.1`
 
 - **Architecture**
   - [Architecture of the core](architecture)
@@ -18,7 +18,7 @@
 - **Changelog**
   - [Phase 0](changelog-phase-0)
   - [Phase 1](changelog-phase-1)
-  - [Phase 2](changelog-phase-2)
+  - [phase-2](changelog-phase-2)
 - **For agents**
   - [NOTES](agents-NOTES)
   - [CLEO](agents-CLEO)
