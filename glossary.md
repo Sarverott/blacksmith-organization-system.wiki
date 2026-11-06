@@ -62,6 +62,7 @@ Internal parts of `.BOS/`:
 | [GRIH](glossary-grih) | The version scale of a scope: Generation, Reconstruction, Integration, Hooking |
 | [authors](glossary-authors) | Every entity that makes a project (people, agents, bots), one line each in `.github/AUTHORS` |
 | [mirror](glossary-mirror) | A copy of a project's repository on another host, kept identical to the source by the loop |
+| [omnis](glossary-omnis) | `.omnis.toml`: a halo of weak hashes of an element's files, together pinning each down (draft) |
 
 ## Tree
 

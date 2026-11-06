@@ -1,4 +1,4 @@
-**[Home](Home)** · `1.5.1`
+**[Home](Home)** · `1.6.0`
 
 - **Architecture**
   - [Architecture of the core](architecture)
@@ -45,6 +45,7 @@
     - [GRIH](glossary-grih)
     - [Authors](glossary-authors)
     - [Mirror](glossary-mirror)
+    - [Omnis](glossary-omnis)
   - **Elements**
     - [Artefact](glossary-artefact)
     - [Element anatomy](glossary-element-anatomy)
