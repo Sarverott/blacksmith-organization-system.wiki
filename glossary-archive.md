@@ -22,6 +22,8 @@ fast-changing forge.
 
 - [sarcophags](glossary-sarcophag): encrypted containers, one bare repository each
 - [exhibits](glossary-exhibit)
+- [repos mirrors](glossary-repos-mirrors): `archive/.repos-mirrors/<scope>___<project>.git`, the
+  read-only clones moved out of the forge as bare mirrors (`bos archive mirror`, Q6)
 - mirror packs: `archive/<pack>/<repo>`, filled from `.BOS/data/<pack>.gitlist` by `pull-archive`
 
 ## Lifecycle

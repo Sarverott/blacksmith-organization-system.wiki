@@ -1,4 +1,4 @@
-**[Home](Home)** · `1.10.0`
+**[Home](Home)** · `1.11.0`
 
 - **Architecture**
   - [Architecture of the core](architecture)
@@ -45,6 +45,7 @@
     - [GRIH](glossary-grih)
     - [Authors](glossary-authors)
     - [Mirror](glossary-mirror)
+    - [Repos mirrors](glossary-repos-mirrors)
     - [Omnis](glossary-omnis)
     - [Almanac](glossary-almanac)
     - [Almanac (the owner's draft)](almanac)
