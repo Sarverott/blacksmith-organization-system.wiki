@@ -63,6 +63,7 @@ Internal parts of `.BOS/`:
 | [authors](glossary-authors) | Every entity that makes a project (people, agents, bots), one line each in `.github/AUTHORS` |
 | [mirror](glossary-mirror) | A copy of a project's repository on another host, kept identical to the source by the loop |
 | [omnis](glossary-omnis) | `.omnis.toml`: a halo of weak hashes of an element's files, together pinning each down (draft) |
+| [almanac](glossary-almanac) | The rules of the environment (judged by code) and the chains of events met before (draft) |
 
 ## Tree
 

@@ -1,4 +1,4 @@
-**[Home](Home)** · `1.6.0`
+**[Home](Home)** · `1.7.0`
 
 - **Architecture**
   - [Architecture of the core](architecture)
@@ -18,7 +18,7 @@
 - **Changelog**
   - [Phase 0](changelog-phase-0)
   - [Phase 1](changelog-phase-1)
-  - [phase-2](changelog-phase-2)
+  - [if command below here works then all stuff with special task script (`sh .husky/task`) is overkill - is that your way to express yourself?](changelog-phase-2)
 - **For agents**
   - [NOTES](agents-NOTES)
   - [CLEO](agents-CLEO)
@@ -46,6 +46,7 @@
     - [Authors](glossary-authors)
     - [Mirror](glossary-mirror)
     - [Omnis](glossary-omnis)
+    - [Almanac](glossary-almanac)
   - **Elements**
     - [Artefact](glossary-artefact)
     - [Element anatomy](glossary-element-anatomy)
