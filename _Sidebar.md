@@ -1,4 +1,4 @@
-**[Home](Home)** · `1.11.0`
+**[Home](Home)** · `1.12.0`
 
 - **Architecture**
   - [Architecture of the core](architecture)
@@ -39,6 +39,7 @@
     - [Data (`.BOS/data`)](glossary-data)
     - [Nestrelm (`.BOS/nests`)](glossary-nestrelm)
     - [Storylines (`.BOS/storylines`)](glossary-storylines)
+    - [Daemon](glossary-daemon)
     - [Views](glossary-views)
   - **Loop**
     - [Craft loop](glossary-craft-loop)
