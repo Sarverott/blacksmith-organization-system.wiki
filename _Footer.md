@@ -1,1 +1,1 @@
-Blacksmith Organization System `1.9.0` · [repository](https://github.com/Sarverott/blacksmith-organization-system) · [documentation](https://blacksmith-organization-system.readthedocs.io/) · generated from `docs/` by `scripts/gh-wiki.py`, do not edit here
+Blacksmith Organization System `1.10.0` · [repository](https://github.com/Sarverott/blacksmith-organization-system) · [documentation](https://blacksmith-organization-system.readthedocs.io/) · generated from `docs/` by `scripts/gh-wiki.py`, do not edit here

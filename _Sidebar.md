@@ -1,4 +1,4 @@
-**[Home](Home)** · `1.9.0`
+**[Home](Home)** · `1.10.0`
 
 - **Architecture**
   - [Architecture of the core](architecture)
@@ -47,6 +47,10 @@
     - [Mirror](glossary-mirror)
     - [Omnis](glossary-omnis)
     - [Almanac](glossary-almanac)
+    - [Almanac (the owner's draft)](almanac)
+    - **Rulesets**
+      - [Ruleset bos-environment](almanac-rulesets-bos-environment)
+      - [Ruleset blacksmith-organization-system](almanac-rulesets-blacksmith-organization-system)
   - **Elements**
     - [Artefact](glossary-artefact)
     - [Element anatomy](glossary-element-anatomy)
