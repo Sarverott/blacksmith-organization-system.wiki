@@ -1,4 +1,4 @@
-**[Home](Home)** · `1.13.1`
+**[Home](Home)** · `1.14.0`
 
 - **Architecture**
   - [Architecture of the core](architecture)
@@ -22,6 +22,7 @@
 - **For agents**
   - [NOTES](agents-NOTES)
   - [CLEO](agents-CLEO)
+  - [Joker](agents-JOKER)
 - **Glossary**
   - [BOS glossary](glossary)
   - **Network**
