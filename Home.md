@@ -72,5 +72,5 @@ This is the documentation of its core, the npm package
 ---
 
 *This wiki is generated from [`docs/`](https://github.com/Sarverott/blacksmith-organization-system/tree/master/docs) of version
-1.13.0; edit the pages there. The same documentation, searchable:
+1.13.1; edit the pages there. The same documentation, searchable:
 [https://blacksmith-organization-system.readthedocs.io/](https://blacksmith-organization-system.readthedocs.io/).*
