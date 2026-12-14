@@ -1,4 +1,4 @@
-**[Home](Home)** · `1.14.1`
+**[Home](Home)** · `1.15.9`
 
 - **Architecture**
   - [Architecture of the core](architecture)
